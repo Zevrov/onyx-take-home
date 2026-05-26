@@ -4,7 +4,7 @@ A simulated prediction-market trading app built against the [Onyx Predictions AP
 No real orders ever hit the upstream venue — orders are matched against the live upstream
 price, then recorded entirely in this app's own database.
 
-- **Live app:** _(deployed URL goes here after `vercel --prod`)_
+- **Live app:** https://onyx-take-home-8makx6b42-wolf-hopkins-projects.vercel.app
 - **Repo:** https://github.com/Zevrov/onyx-take-home
 
 ---
